@@ -7,3 +7,4 @@ function verificarFreteGratis(valorProduto){
     }
 }
 
+console.log(verificarFreteGratis(300))
