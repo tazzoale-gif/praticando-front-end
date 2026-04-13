@@ -7,4 +7,4 @@ let sub = vencimento - atual;
 // Sua conta matemática perfeita:
 let dias = Math.ceil(sub / (1000 * 60 * 60 * 24));
 
-console.log(dias);
+console.log(`Falta ${dias} dias para o vencimento do prazo!`);
